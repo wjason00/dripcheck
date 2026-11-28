@@ -6,6 +6,21 @@ On the broken fixture H saw £40 on the listing and £43 at review. On the corre
 
 [1:57 hackathon demo](https://drive.google.com/file/d/1CaGLsyc6aMbRkPz_co3iSWFiUecQJSmK/view)
 
+## What the hackathon build demonstrates
+
+| Capability | Evidence and scope |
+| --- | --- |
+| H checkout and replay | The release console runs a matched broken and corrected synthetic booking. H stops at order review and returns six structured fields. |
+| Price verifier | The local verifier compares the returned evidence with the known fixture and reports Flag, Clear or Needs review. A replay of the expanded 92-case synthetic fixture set matched 92/92 on the patched verifier. The separate hosted extraction matched 88 of 92 completed sessions across nine audited fields. |
+| Zendesk | The optional sandbox workflow opens a ticket for a verified finding, appends the rerun evidence, and solves that same ticket when its matched correction clears. |
+
+## Separate experiments and recorded demos
+
+- **Public screening.** A separate screen attempted 1,000 public pages, found 410 booking leads and ranked 100 follow-ups using rules. Order-review verdicts were outside the screen. H separately followed one public Stage Door booking from £20 on the listing to £22 in the cart, where it stopped.
+- **Cognee.** A separate workspace trial retrieved the matching synthetic Flag and Clear with their evidence. A second eight-record trial retrieved the four records that matched its query. The millions-scale screening animation illustrates a proposed workflow.
+- **ElevenLabs.** Generated narration accompanies the recorded synthetic checkout, Stage Door preview and illustrative screening clip. Live voice briefings are a proposed console option.
+- **AWS and incident.io.** Versioned S3-compatible receipt storage was exercised in local emulation. Hosted scheduling and incident escalation are proposed.
+
 ## Run locally
 
 Use Python 3.10 or later. The local demo has no third-party Python dependencies.
