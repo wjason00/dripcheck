@@ -42,7 +42,7 @@ def h_request(key, route, payload=None, method=None):
             content = reply.read()
             return json.loads(content) if content else None
     except HTTPError as exc:
-        raise RuntimeError(f"H API returned HTTP {exc.code} for {request.method} {route}") from None
+        raise RuntimeError(f"H API returned HTTP {exc.code} for {request.get_method()} {route}") from None
 
 
 @contextmanager
