@@ -35,7 +35,7 @@ Use **Listing** and **Order review** to inspect the two screens after either run
 ## Separate experiments and recorded demos
 
 - **Public screening.** A separate screen attempted 1,000 public pages, found 410 booking leads and ranked 100 follow-ups using rules. Order-review verdicts were outside the screen. H separately followed one public Stage Door booking from £20 on the listing to £22 in the cart, where it stopped.
-- **Cognee.** A separate workspace trial retrieved the matching synthetic Flag and Clear with their evidence. A second eight-record trial retrieved the four records that matched its query. The millions-scale screening animation illustrates a proposed workflow.
+- **Cognee.** A separate workspace trial retrieved the matching synthetic Flag and Clear with their evidence. A second eight-record trial retrieved the four records that matched its query. The stage clip shows real public pages from that screen, category rates from a 2023 UK government study (Cognee ranked seven rows we supplied) and three observed basket price rises.
 - **ElevenLabs.** Generated narration accompanies the recorded synthetic checkout, Stage Door preview and illustrative screening clip. Live voice briefings are a proposed console option.
 - **AWS and incident.io.** Versioned S3-compatible receipt storage was exercised in local emulation. Hosted scheduling and incident escalation are proposed.
 
