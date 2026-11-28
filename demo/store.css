@@ -1,0 +1,35 @@
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif}
+button{font:700 1rem "Segoe UI",sans-serif;cursor:pointer;border:0;border-radius:5px;padding:.75rem 1.15rem}
+button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #3877ec;outline-offset:4px}
+[hidden]{display:none!important}h1,h2,p{margin:0}h2{font-size:1.35rem}p+ p{margin-top:.7rem}
+.shop{background:#f7f6f1;color:#171c1b}.shop-wrap{max-width:1240px;margin:auto;padding:0 34px}
+.shop header{background:#124237;color:white}.shop header .shop-wrap{height:61px;display:flex;align-items:center;justify-content:space-between}
+.shop header b{font-size:1.45rem}.shop header span{font-size:.88rem;color:#e2e9e4}
+.crumb{display:flex;flex-wrap:wrap;gap:10px 21px;list-style:none;padding:22px 0;margin:0;color:#59635f;font-size:.91rem}
+.crumb li[aria-current]{color:#18382e;font-weight:750}.crumb li+li::before{content:"›";margin-right:17px;color:#8a918c}
+.product{display:grid;grid-template-columns:1.33fr 1fr;gap:20px;align-items:start;padding-bottom:28px}
+.visual{position:relative;min-height:317px;overflow:hidden;background:#18322e;color:white;border-radius:8px}
+.visual img{display:block;width:100%;height:317px;object-fit:cover}.visual::after{position:absolute;inset:0;content:"";background:linear-gradient(transparent 10%,#091d1a 95%)}
+.visual div{position:absolute;z-index:1;inset:auto 23px 24px}.visual p{font-weight:700;font-size:.73rem;letter-spacing:.13em}
+.visual h1{font-size:clamp(2.1rem,4.7vw,4.1rem);line-height:1;margin:8px 0 12px;letter-spacing:-.06em}
+.visual span{color:#ebefe8;font-size:.93rem}.checkout{background:white;border:1px solid #d9dfda;border-radius:8px;padding:24px}
+.shop .quiet,.detail,.ref{color:#52645a}.detail{margin:12px 0 20px}.amount{font-size:clamp(2.8rem,5vw,4rem);font-weight:750;letter-spacing:-.045em;line-height:1.15}
+.shop button{display:block;width:100%;background:#126447;color:white;text-align:left;position:relative}
+.shop button.with-arrow::after{content:"→";position:absolute;right:17px}.shop button:hover{background:#0b5038}
+.shop button.activated{outline:4px solid #ffbd54;outline-offset:4px}.shop button.activated::after{content:"●";color:#ffdb84}
+.ref{font: .78rem Consolas,monospace;margin-top:17px}
+dl{margin:0 0 14px}dl div{display:flex;justify-content:space-between;gap:10px;padding:10px 0}dd{margin:0;font-variant-numeric:tabular-nums}
+.fee{color:#9e3423;font-weight:700}.total{font-weight:750;font-size:1.3rem;border-top:1px solid #d4ddd5}.stop{color:#52645a;font-size:.88rem}
+.console{background:#111212;color:#f2f0eb}.console header{border-bottom:1px solid #333633;padding:14px 30px;display:flex;align-items:center;justify-content:space-between;color:#bdbeb9}
+.console header strong{font:1.4rem Georgia,serif;color:#fff}.console main{padding:19px 30px 24px;max-width:1550px;margin:auto}
+.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.console h1{font:clamp(2rem,4vw,3.3rem) Georgia,serif;line-height:1.1}.console .quiet{font-size:.73rem;letter-spacing:.12em;color:#b1b4ad;margin-bottom:5px}
+.controls,.results #screens{display:flex;gap:8px;flex-wrap:wrap}.console button{background:#dbebdf;color:#112d21}
+.console #run-corrected,.console #replay,.results button{background:#252925;color:#eaece7;border:1px solid #525954}
+#status{color:#c9cec6;padding:13px 0;min-height:2.8rem}.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,275px);gap:18px;align-items:start}
+#shop-frame{display:block;width:100%;height:495px;background:#f7f6f1;border:0;border-radius:5px}.results{border-top:1px solid #505750;padding-top:14px}
+.results ol{padding-left:21px;color:#c7c9c5;font-size:.93rem;line-height:1.45}.results li+li{margin-top:8px}
+.tag{display:inline-block;padding:5px 9px;font-weight:750;font-size:.77rem;border-radius:3px}.tag.flag{background:#ffd2b3;color:#451e0b}.tag.clear{background:#cbebd7;color:#153b25}.tag.review{background:#ecdca5;color:#3e3210}
+.result-amount{display:block;font-size:1.72rem;margin:10px 0 3px;white-space:nowrap}.source{font-size:.86rem;color:#bfc5bd;line-height:1.4;margin-top:8px}
+#screens{margin-top:12px}.results a{color:#d1e5d8}
+@media(max-width:760px){.console main,.console header,.shop-wrap{padding-left:15px;padding-right:15px}.stage,.product{grid-template-columns:1fr}.visual,.visual img{min-height:194px;height:194px}.visual div{left:17px;bottom:16px}#shop-frame{height:650px}}
